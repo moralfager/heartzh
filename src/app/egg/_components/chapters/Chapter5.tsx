@@ -37,9 +37,9 @@ export default function Chapter5() {
         setStage('pause');
       }, 500);
 
-      // After pause, show location check
+      // After pause, show final question
       setTimeout(() => {
-        setStage('location-check');
+        setStage('final-question');
       }, 3500);
     }
   };
